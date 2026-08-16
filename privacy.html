@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>grunk — Privacy Policy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🎰 grunk</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </header>
+
+  <main class="legal">
+    <h1>Privacy Policy</h1>
+    <p class="muted">Last updated: 2026</p>
+
+    <h2>1. Overview</h2>
+    <p>This Privacy Policy explains what data the grunk Discord bot collects, why it is collected, and how it is stored and
+       protected. By using the bot you agree to the practices described below.</p>
+
+    <h2>2. Data We Collect</h2>
+    <p>To operate the virtual economy, the bot stores the following data for players who use it:</p>
+    <ul>
+      <li><strong>Discord user ID</strong> — used to identify your account and associate balances with you;</li>
+      <li><strong>Discord username / display name</strong> — used in profiles and leaderboards;</li>
+      <li><strong>Virtual balances</strong> (wallet, bank, savings) — required for the economy to function;</li>
+      <li><strong>Transaction history</strong> — every balance change is recorded in a ledger for security and anti-exploit purposes;</li>
+      <li><strong>Gambling statistics</strong> — games played, amounts bet, wins and losses;</li>
+      <li><strong>Casino ownership and prediction market bets</strong> — required for those features;</li>
+      <li><strong>Admin action logs</strong> — actions performed by bot admins for accountability.</li>
+    </ul>
+    <p>The bot does <strong>not</strong> collect: email addresses, real names, payment information, IP addresses,
+       or any real-world financial data.</p>
+
+    <h2>3. AI Feature (&quot;!ask&quot;)</h2>
+    <p>The <code>!ask</code> command sends your question text to Google's Gemini API to generate a response.
+       This processing is performed by <strong>Google</strong> as a third-party service, and your question may be processed
+       according to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+       Questions are used only to answer your request and are not stored in the bot's database.
+       You can avoid the AI feature entirely by not using <code>!ask</code>.</p>
+
+    <h2>4. Why We Collect Data</h2>
+    <p>Data is used exclusively to: run the persistent economy, keep leaderboards and profiles accurate,
+       prevent exploits and double-spending, resolve disputes, and provide support.</p>
+
+    <h2>5. Storage &amp; Security</h2>
+    <p>All data is stored in a SQLite database on the server that hosts the bot. The database uses WAL mode and atomic
+       transactions to protect integrity. Access to the host and database is restricted to the bot owner.
+       We do not sell, rent, or share your data with any third parties except Google as described in Section 3.</p>
+
+    <h2>6. Data Retention</h2>
+    <p>Data is retained as long as the bot operates and you continue to use it. An economy reset
+       (<code>!admin reset</code>) deletes all player balances, transaction history, gambling statistics, casinos and market bets.
+       Admin action logs are retained for accountability.</p>
+
+    <h2>7. Your Rights &amp; Deletion</h2>
+    <p>You may request deletion of your data at any time by contacting the bot owner via Discord at <strong>grunk#8943</strong>.
+       We will delete your account data (user ID, balances, transactions, statistics) within a reasonable time,
+       except where retention is required for security or legal reasons.</p>
+
+    <h2>8. Children</h2>
+    <p>The bot is not directed at children under 13. Discord's Terms require users to be 13 or older, and we do not knowingly
+       collect data from children under 13. If you believe a child under 13 has used the bot, contact us to have the data removed.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy as the bot evolves. Changes take effect when posted on this page.
+       Continued use of the bot after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>10. Contact</h2>
+    <p>Privacy questions? Contact the bot owner via Discord at <strong>grunk#8943</strong>.</p>
+  </main>
+
+  <footer>
+    <p>grunk &copy; <span id="year"></span> — <a href="index.html">Home</a> · <a href="terms.html">Terms of Service</a></p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
